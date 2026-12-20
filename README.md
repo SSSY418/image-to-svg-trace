@@ -149,6 +149,6 @@ examples/                             demo 的输入、输出、渲染图、对�
 
 ## 许可证
 
-MIT © 2026 SSSY418，见 [LICENSE](LICENSE)。
+MIT + AI 使用限制 © 2026 SSSY418，见 [LICENSE](LICENSE)。
 
 描摹产物是输入图的衍生品：源图你能怎么用，描摹结果才能怎么用；源图的授权限制，同样落在结果上。
