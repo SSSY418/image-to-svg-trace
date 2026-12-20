@@ -149,6 +149,6 @@ examples/                              demo input, output, render, comparison
 
 ## License
 
-MIT © 2026 SSSY418. See [LICENSE](LICENSE).
+MIT + AI restriction © 2026 SSSY418. See [LICENSE](LICENSE).
 
 Tracing produces a derivative of the input image. Whatever rights you have in the source, that's what you get in the trace — and whatever obligations the source carries, so does the output.
